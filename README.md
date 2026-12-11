@@ -2,7 +2,7 @@
 
 > **Trainer reference:** This copy has the class and two-object exercise completed. The steps below follow the learner build sequence; all three run modes work now.
 
-A second analyst needs a small program they can run and understand without opening a notebook. This project keeps the familiar sales-order price rules in one module, one order's data and behavior in a class, and the CSV input in `data/`. The sample orders are fictional.
+A second analyst needs a small program they can run and understand without opening a notebook. This is the project keeps the familiar sales-order price rules in one module, one order's data and behavior in a class, and the CSV input in `data/`. The sample orders are fictional.
 
 ## What is in the folder?
 
